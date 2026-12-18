@@ -15,6 +15,7 @@ and reacts to keys.
 
 from __future__ import annotations
 
+import sys
 from typing import TYPE_CHECKING
 
 import pygame
@@ -30,6 +31,7 @@ if TYPE_CHECKING:
     from .app import App
 
 SPEEDS = (0.25, 0.5, 1.0, 2.0, 4.0, 8.0)
+FULLSCREEN_KEY = ("Cmd F" if sys.platform == "darwin" else "F11", "fullscreen")
 AUTOPLAY_DELAY = 6.0                 # seconds the result card stays up before autoplay moves on
 TRAIL_LENGTH = 10
 ALGORITHM_KEYS = {**{pygame.K_1 + i: name for i, name in enumerate(ALGORITHM_NAMES)},
@@ -451,7 +453,7 @@ class GameScreen:
         """The key list, drawn upward from the bottom of the panel. Returns its top."""
         head, size = self.fs(13), self.fs(13)
         keys = [("1-4", "runner algorithm"), ("R", "replay (same seed)"), ("S", "new seed"),
-                ("N", "next map"), ("G", "random labyrinth"), ("M", "menu"), ("F11", "fullscreen")]
+                ("N", "next map"), ("G", "random labyrinth"), ("M", "menu"), FULLSCREEN_KEY]
         row = round(size * 1.95)
         column = width // 2
         rows = (len(keys) + 1) // 2

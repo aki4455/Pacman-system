@@ -8,7 +8,8 @@ SCREEN at a time (menu, game or Algorithm Lab). Every screen has the same three 
     update(dt)            advance time by dt seconds
     draw(surface)         draw itself (the layout adapts to the window size every frame)
 
-F11 switches between a window and full screen on every screen.
+F11 (or Cmd+F / Ctrl+F: on a Mac, F11 belongs to the system) switches between a window and
+full screen on every screen.
 """
 
 from __future__ import annotations
@@ -93,7 +94,7 @@ class App:
             for event in pygame.event.get():
                 if event.type == pygame.QUIT:
                     self.running = False
-                elif event.type == pygame.KEYDOWN and event.key == pygame.K_F11:
+                elif event.type == pygame.KEYDOWN and _is_fullscreen_key(event):
                     self.settings.fullscreen = not self.settings.fullscreen
                     self._open_window()
                 else:
@@ -118,6 +119,11 @@ def run_app(settings: Settings | None = None, screen: str = "menu") -> None:
     elif screen == "lab":
         app.open_lab(app.settings.map_index)
     app.run()
+
+
+def _is_fullscreen_key(event: pygame.event.Event) -> bool:
+    command_or_ctrl = event.mod & (pygame.KMOD_META | pygame.KMOD_CTRL)
+    return event.key == pygame.K_F11 or (event.key == pygame.K_f and bool(command_or_ctrl))
 
 
 def _make_crisp_on_windows() -> None:

@@ -1,0 +1,523 @@
+{
+ "machine": "Windows 10, AMD64 Family 25 Model 33 Stepping 0, AuthenticAMD, Python 3.10.19",
+ "scaling": [
+  {
+   "V": 243,
+   "E": 269,
+   "worst_ms": {
+    "BFS": 0.1050000009854557,
+    "DFS": 0.13269999908516183,
+    "A*": 0.29099999846948776,
+    "Greedy": 0.21670000023732428
+   },
+   "explored_BFS": 120.49,
+   "explored_A*": 33.87,
+   "recursive_dfs": "ok"
+  },
+  {
+   "V": 973,
+   "E": 1081,
+   "worst_ms": {
+    "BFS": 0.43310000000928994,
+    "DFS": 0.5383999996411148,
+    "A*": 1.2330999998084735,
+    "Greedy": 0.9169000004476402
+   },
+   "explored_BFS": 462.81,
+   "explored_A*": 115.91,
+   "recursive_dfs": "ok"
+  },
+  {
+   "V": 2189,
+   "E": 2433,
+   "worst_ms": {
+    "BFS": 0.9698000012576813,
+    "DFS": 1.2294999996811384,
+    "A*": 2.884300000005169,
+    "Greedy": 2.1503000007214723
+   },
+   "explored_BFS": 1153.97,
+   "explored_A*": 242.8,
+   "recursive_dfs": "RecursionError"
+  },
+  {
+   "V": 3885,
+   "E": 4313,
+   "worst_ms": {
+    "BFS": 1.7191999995702645,
+    "DFS": 2.2160999997140607,
+    "A*": 5.166400000234717,
+    "Greedy": 3.848800000923802
+   },
+   "explored_BFS": 1741.06,
+   "explored_A*": 347.44,
+   "recursive_dfs": "RecursionError"
+  },
+  {
+   "V": 8728,
+   "E": 9679,
+   "worst_ms": {
+    "BFS": 3.9958000015758444,
+    "DFS": 5.002400001103524,
+    "A*": 11.886099999173894,
+    "Greedy": 8.793999999397784
+   },
+   "explored_BFS": 4344.95,
+   "explored_A*": 757.93,
+   "recursive_dfs": "RecursionError"
+  },
+  {
+   "V": 15548,
+   "E": 17271,
+   "worst_ms": {
+    "BFS": 7.266800001161755,
+    "DFS": 8.941200001572724,
+    "A*": 23.21769999980461,
+    "Greedy": 16.53999999871303
+   },
+   "explored_BFS": 6701.73,
+   "explored_A*": 1385.24,
+   "recursive_dfs": "RecursionError"
+  },
+  {
+   "V": 34884,
+   "E": 38663,
+   "worst_ms": {
+    "BFS": 18.69049999913841,
+    "DFS": 22.54690000154369,
+    "A*": 60.59640000057698,
+    "Greedy": 41.36650000145892
+   },
+   "explored_BFS": 17406.16,
+   "explored_A*": 3413.03,
+   "recursive_dfs": "RecursionError"
+  },
+  {
+   "V": 62107,
+   "E": 68917,
+   "worst_ms": {
+    "BFS": 38.6480000015581,
+    "DFS": 48.320800000510644,
+    "A*": 119.06500000077358,
+    "Greedy": 83.09850000114238
+   },
+   "explored_BFS": 30855.36,
+   "explored_A*": 5455.48,
+   "recursive_dfs": "RecursionError"
+  }
+ ],
+ "structures": [
+  {
+   "V": 243,
+   "deque_ms": 0.06239999856916256,
+   "list_queue_ms": 0.06519999988086056,
+   "matrix_ms": 0.10819999988598283,
+   "heap_ms": 0.2843000002030749,
+   "list_min_ms": 0.3077000001212582,
+   "bfs_peak": 20,
+   "astar_peak": 28,
+   "adjacency_kb": 29.9765625,
+   "matrix_kb": 71.19140625
+  },
+  {
+   "V": 973,
+   "deque_ms": 0.2612999996927101,
+   "list_queue_ms": 0.2767999994830461,
+   "matrix_ms": 0.5299000004015397,
+   "heap_ms": 1.2010000009468058,
+   "list_min_ms": 1.812900000004447,
+   "bfs_peak": 38,
+   "astar_peak": 82,
+   "adjacency_kb": 119.7109375,
+   "matrix_kb": 978.701171875
+  },
+  {
+   "V": 2189,
+   "deque_ms": 0.6316999988484895,
+   "list_queue_ms": 0.6672999988950323,
+   "matrix_ms": 1.3956000002508517,
+   "heap_ms": 2.8210000000399305,
+   "list_min_ms": 5.941900000834721,
+   "bfs_peak": 68,
+   "astar_peak": 139,
+   "adjacency_kb": 260.203125,
+   "matrix_kb": 4801.263671875
+  },
+  {
+   "V": 3885,
+   "deque_ms": 1.1433999989094445,
+   "list_queue_ms": 1.192200001241872,
+   "matrix_ms": 3.1171999999060063,
+   "heap_ms": 5.091200000606477,
+   "list_min_ms": 16.069600000264472,
+   "bfs_peak": 72,
+   "astar_peak": 236,
+   "adjacency_kb": 477.9609375,
+   "matrix_kb": 14955.732421875
+  },
+  {
+   "V": 8728,
+   "deque_ms": 2.6424000006954884,
+   "list_queue_ms": 2.7496000002429355,
+   "matrix_ms": 11.579399999391171,
+   "heap_ms": 11.75379999949655,
+   "list_min_ms": 56.4276000004611,
+   "bfs_peak": 104,
+   "astar_peak": 444,
+   "adjacency_kb": 1038.1484375,
+   "matrix_kb": 74878.3984375
+  },
+  {
+   "V": 15548,
+   "deque_ms": 4.755399999339716,
+   "list_queue_ms": 4.78819999989355,
+   "matrix_ms": 28.35899999990943,
+   "heap_ms": 22.05379999941215,
+   "list_min_ms": 121.55540000094334,
+   "bfs_peak": 130,
+   "astar_peak": 564,
+   "adjacency_kb": 1912.25,
+   "matrix_kb": 236939.98046875
+  }
+ ],
+ "heuristic": {
+  "wrap-aware Manhattan (project)": {
+   "explored": 26.778,
+   "not_shortest": 0,
+   "worst_extra_steps": 0,
+   "trips": 1000
+  },
+  "plain Manhattan (ignores tunnels)": {
+   "explored": 27.974,
+   "not_shortest": 124,
+   "worst_extra_steps": 25,
+   "trips": 1000
+  },
+  "h = 0 (Dijkstra)": {
+   "explored": 110.516,
+   "not_shortest": 0,
+   "worst_extra_steps": 0,
+   "trips": 1000
+  }
+ },
+ "decisions": {
+  "runner": {
+   "decisions": 14620,
+   "mean_ms": 0.26046491107622455,
+   "p99_ms": 0.5330000003596069,
+   "max_ms": 0.6482999997388106,
+   "mean_searches": 3.5008207934336526,
+   "max_searches": 7
+  },
+  "hunter": {
+   "decisions": 40001,
+   "mean_ms": 0.07709959999209132,
+   "p99_ms": 0.14840000039839651,
+   "max_ms": 0.2822999995260034,
+   "mean_searches": 1.329041773955651,
+   "max_searches": 3
+  }
+ },
+ "games": [
+  {
+   "runner": "BFS",
+   "territory": true,
+   "map": "Downtown",
+   "games": 100,
+   "cleared": 87,
+   "time_up": 0,
+   "deaths": 1.12,
+   "time": 84.90483333333086,
+   "explored": 12.319089283124667,
+   "route": 4.089524822352202
+  },
+  {
+   "runner": "BFS",
+   "territory": true,
+   "map": "Arena",
+   "games": 100,
+   "cleared": 67,
+   "time_up": 0,
+   "deaths": 1.86,
+   "time": 108.78766666666579,
+   "explored": 16.64032189750106,
+   "route": 4.5066073697585765
+  },
+  {
+   "runner": "BFS",
+   "territory": true,
+   "map": "Twin Islands",
+   "games": 100,
+   "cleared": 100,
+   "time_up": 0,
+   "deaths": 0.42,
+   "time": 90.04716666666302,
+   "explored": 11.987586327476178,
+   "route": 3.771920622432031
+  },
+  {
+   "runner": "BFS",
+   "territory": true,
+   "map": "Vortex",
+   "games": 100,
+   "cleared": 92,
+   "time_up": 0,
+   "deaths": 0.9,
+   "time": 88.51983333333084,
+   "explored": 19.426660497202707,
+   "route": 5.8479787994784
+  },
+  {
+   "runner": "BFS",
+   "territory": true,
+   "map": "Labyrinth",
+   "games": 100,
+   "cleared": 98,
+   "time_up": 0,
+   "deaths": 0.72,
+   "time": 96.69083333332958,
+   "explored": 12.275690324470812,
+   "route": 3.955247930857687
+  },
+  {
+   "runner": "DFS",
+   "territory": true,
+   "map": "Downtown",
+   "games": 100,
+   "cleared": 22,
+   "time_up": 16,
+   "deaths": 2.38,
+   "time": 177.48100000003723,
+   "explored": 22.72720658751943,
+   "route": 14.34104963788485
+  },
+  {
+   "runner": "DFS",
+   "territory": true,
+   "map": "Arena",
+   "games": 100,
+   "cleared": 0,
+   "time_up": 0,
+   "deaths": 3.0,
+   "time": 84.72000000000045,
+   "explored": 26.412203585887795,
+   "route": 16.368883747831116
+  },
+  {
+   "runner": "DFS",
+   "territory": true,
+   "map": "Twin Islands",
+   "games": 100,
+   "cleared": 19,
+   "time_up": 49,
+   "deaths": 1.79,
+   "time": 211.84833333339483,
+   "explored": 26.187788695725203,
+   "route": 16.644046919179193
+  },
+  {
+   "runner": "DFS",
+   "territory": true,
+   "map": "Vortex",
+   "games": 100,
+   "cleared": 81,
+   "time_up": 1,
+   "deaths": 1.26,
+   "time": 116.93050000000063,
+   "explored": 31.34468262034556,
+   "route": 14.331839600850042
+  },
+  {
+   "runner": "DFS",
+   "territory": true,
+   "map": "Labyrinth",
+   "games": 100,
+   "cleared": 46,
+   "time_up": 9,
+   "deaths": 2.09,
+   "time": 165.98183333336212,
+   "explored": 28.802981895633653,
+   "route": 14.46039440343726
+  },
+  {
+   "runner": "A*",
+   "territory": true,
+   "map": "Downtown",
+   "games": 100,
+   "cleared": 83,
+   "time_up": 0,
+   "deaths": 1.09,
+   "time": 86.94749999999743,
+   "explored": 5.440342938794951,
+   "route": 4.143367468444868
+  },
+  {
+   "runner": "A*",
+   "territory": true,
+   "map": "Arena",
+   "games": 100,
+   "cleared": 70,
+   "time_up": 0,
+   "deaths": 1.92,
+   "time": 103.75799999999869,
+   "explored": 6.367148715734945,
+   "route": 4.420591409453918
+  },
+  {
+   "runner": "A*",
+   "territory": true,
+   "map": "Twin Islands",
+   "games": 100,
+   "cleared": 99,
+   "time_up": 0,
+   "deaths": 0.47,
+   "time": 88.17749999999667,
+   "explored": 5.0252023627215054,
+   "route": 3.7236053380004375
+  },
+  {
+   "runner": "A*",
+   "territory": true,
+   "map": "Vortex",
+   "games": 100,
+   "cleared": 91,
+   "time_up": 0,
+   "deaths": 0.93,
+   "time": 88.49383333333053,
+   "explored": 8.54907885349784,
+   "route": 5.846531537202568
+  },
+  {
+   "runner": "A*",
+   "territory": true,
+   "map": "Labyrinth",
+   "games": 100,
+   "cleared": 97,
+   "time_up": 0,
+   "deaths": 0.73,
+   "time": 93.47866666666276,
+   "explored": 5.905486896962477,
+   "route": 3.92696545562835
+  },
+  {
+   "runner": "Greedy",
+   "territory": true,
+   "map": "Downtown",
+   "games": 100,
+   "cleared": 85,
+   "time_up": 0,
+   "deaths": 1.03,
+   "time": 85.2566666666632,
+   "explored": 5.485708682649409,
+   "route": 4.239692111585037
+  },
+  {
+   "runner": "Greedy",
+   "territory": true,
+   "map": "Arena",
+   "games": 100,
+   "cleared": 71,
+   "time_up": 0,
+   "deaths": 1.76,
+   "time": 102.05649999999717,
+   "explored": 6.2340544492709995,
+   "route": 4.6706378220291604
+  },
+  {
+   "runner": "Greedy",
+   "territory": true,
+   "map": "Twin Islands",
+   "games": 100,
+   "cleared": 98,
+   "time_up": 0,
+   "deaths": 0.49,
+   "time": 86.73999999999668,
+   "explored": 5.008598147409476,
+   "route": 3.7923591720959093
+  },
+  {
+   "runner": "Greedy",
+   "territory": true,
+   "map": "Vortex",
+   "games": 100,
+   "cleared": 91,
+   "time_up": 0,
+   "deaths": 0.92,
+   "time": 89.07616666666361,
+   "explored": 8.204325603007646,
+   "route": 5.821273180416508
+  },
+  {
+   "runner": "Greedy",
+   "territory": true,
+   "map": "Labyrinth",
+   "games": 100,
+   "cleared": 97,
+   "time_up": 0,
+   "deaths": 0.68,
+   "time": 94.6274999999967,
+   "explored": 5.7026359143327845,
+   "route": 4.052830612550546
+  },
+  {
+   "runner": "A*",
+   "territory": false,
+   "map": "Downtown",
+   "games": 100,
+   "cleared": 86,
+   "time_up": 0,
+   "deaths": 1.05,
+   "time": 90.27633333333065,
+   "explored": 5.464247942244907,
+   "route": 4.15882650480526
+  },
+  {
+   "runner": "A*",
+   "territory": false,
+   "map": "Arena",
+   "games": 100,
+   "cleared": 68,
+   "time_up": 0,
+   "deaths": 1.83,
+   "time": 105.31633333333102,
+   "explored": 5.544739828173124,
+   "route": 3.8901766899011183
+  },
+  {
+   "runner": "A*",
+   "territory": false,
+   "map": "Twin Islands",
+   "games": 100,
+   "cleared": 98,
+   "time_up": 0,
+   "deaths": 0.69,
+   "time": 95.12849999999679,
+   "explored": 4.859939388975346,
+   "route": 3.4912359734622
+  },
+  {
+   "runner": "A*",
+   "territory": false,
+   "map": "Vortex",
+   "games": 100,
+   "cleared": 86,
+   "time_up": 0,
+   "deaths": 1.1,
+   "time": 98.24299999999783,
+   "explored": 7.355640681861712,
+   "route": 4.574449339207049
+  },
+  {
+   "runner": "A*",
+   "territory": false,
+   "map": "Labyrinth",
+   "games": 100,
+   "cleared": 90,
+   "time_up": 0,
+   "deaths": 1.01,
+   "time": 107.66833333332995,
+   "explored": 6.079589478692313,
+   "route": 3.837898457146741
+  }
+ ]
+}

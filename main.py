@@ -1,7 +1,7 @@
 """
 Maze Chase AI - start here.
 
-    python main.py                  the menu (on Windows you can also double-click run.bat)
+    python main.py                  the menu (or double-click run.bat / run.command)
     python main.py --play           straight into a game
     python main.py --demo           self-running demo: every round, then the next map
     python main.py --lab            the Algorithm Lab (BFS, DFS, A*, Greedy side by side)
@@ -16,7 +16,7 @@ Options:
     --hunters 1-4                            how many hunters
     --speed 0.25-8                           game speed
     --seed N                                 random seed: the same seed gives the same game
-    --fullscreen                             start in full screen (F11 switches any time)
+    --fullscreen                             start in full screen (F11 or Cmd+F switches any time)
 """
 
 from __future__ import annotations
@@ -38,7 +38,7 @@ def parse_arguments(argv: list[str] | None) -> argparse.Namespace:
         prog="main.py",
         description="Maze Chase AI - a self-playing maze chase driven by BFS, DFS, A* and Greedy search.",
         epilog="Without options the menu opens. In the game: Space = pause, -> = one step, "
-               "1-4 = runner algorithm, P/V/D/L = overlays, M = menu, F11 = full screen.")
+               "1-4 = runner algorithm, P/V/D/L = overlays, M = menu, F11 or Cmd+F = full screen.")
     screen = parser.add_mutually_exclusive_group()
     screen.add_argument("--play", action="store_true", help="start a game right away (skip the menu)")
     screen.add_argument("--demo", action="store_true", help="self-running demo: after each round the next map starts")

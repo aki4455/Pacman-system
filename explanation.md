@@ -56,8 +56,10 @@ commands measure them over thousands of searches and hundreds of games.
 
 ## 2. Running it
 
-* **Double-click `run.bat`** (Windows). It uses the project's `.venv` if it exists, otherwise
+* **Windows: double-click `run.bat`.** It uses the project's `.venv` if it exists, otherwise
   `uv run`, otherwise plain `python`.
+* **Mac (or Linux): `bash run.command`** in Terminal, or double-click `run.command` in Finder.
+  Same order; with plain Python it also creates `.venv` and installs pygame by itself.
 * Or in a terminal, in the project folder: `uv run main.py` (or `python main.py`).
 
 ```text
@@ -74,7 +76,8 @@ python -m unittest discover -s tests -v    the 24 tests
 Keys in the game: `Space` pause, `->` one step (exactly one more decision), `1`-`4` switch
 the runner to BFS / DFS / A* / Greedy, `P` routes, `V` explored tiles, `D` danger map,
 `L` labels, `+`/`-` speed, `R` replay (same seed), `S` new seed, `N` next map,
-`G` random labyrinth, `A` autoplay, `M` menu, `F11` full screen.
+`G` random labyrinth, `A` autoplay, `M` menu, `F11` full screen
+(`Cmd+F` on a Mac).
 
 ---
 
@@ -743,7 +746,8 @@ The same algorithm, DFS, is used both to **build** mazes and, in the game, to **
   hunter has the colour of its algorithm.
 * `board.py` draws the maze once into an image (walls with rounded corners) and only copies
   it every frame. `theme.ui_scale()` scales every size with the window, so the layout works on
-  a laptop, a large monitor or a projector. `F11` switches to full screen.
+  a laptop, a large monitor or a projector. `F11` (Mac: `Cmd+F`) switches to full
+  screen.
 
 ---
 
@@ -756,30 +760,30 @@ For every map: 200 random (start, goal) pairs, **the same pairs for every algori
 
 | Map | Algorithm | explored | path | memory | optimal | time |
 |---|---|---:|---:|---:|---:|---:|
-| Downtown | BFS | 93.0 | 12.9 | 12.3 | 100 % | 110 µs |
-| | DFS | 86.5 | 63.4 | 24.1 | 14 % | 135 µs |
-| | A* | 15.9 | 12.9 | 9.3 | 100 % | 57 µs |
-| | Greedy | 15.2 | 13.5 | 9.2 | 80 % | 41 µs |
-| Arena | BFS | 110.5 | 11.6 | 18.9 | 100 % | 109 µs |
-| | DFS | 115.5 | 75.2 | 64.4 | 5 % | 154 µs |
-| | A* | 17.7 | 11.6 | 14.7 | 100 % | 60 µs |
-| | Greedy | 14.7 | 12.5 | 13.8 | 70 % | 39 µs |
-| Twin Islands | BFS | 106.4 | 13.0 | 13.7 | 100 % | 121 µs |
-| | DFS | 97.6 | 76.6 | 29.2 | 10 % | 151 µs |
-| | A* | 21.0 | 13.0 | 10.1 | 100 % | 78 µs |
-| | Greedy | 17.5 | 14.4 | 9.4 | 70 % | 48 µs |
-| Vortex | BFS | 114.5 | 19.2 | 10.5 | 100 % | 98 µs |
-| | DFS | 110.6 | 66.5 | 12.3 | 10 % | 121 µs |
-| | A* | 45.6 | 19.2 | 7.4 | 100 % | 116 µs |
-| | Greedy | 34.6 | 23.1 | 7.3 | 60 % | 72 µs |
-| Labyrinth | BFS | 128.7 | 16.9 | 14.3 | 100 % | 138 µs |
-| | DFS | 131.3 | 84.2 | 24.9 | 4 % | 190 µs |
-| | A* | 33.7 | 16.9 | 9.7 | 100 % | 103 µs |
-| | Greedy | 24.5 | 19.1 | 8.7 | 67 % | 59 µs |
-| **All maps** | **BFS** | **110.6** | **14.7** | **13.9** | **100 %** | **115 µs** |
-| | **DFS** | **108.3** | **73.2** | **31.0** | **9 %** | **150 µs** |
-| | **A\*** | **26.8** | **14.7** | **10.2** | **100 %** | **83 µs** |
-| | **Greedy** | **21.3** | **16.5** | **9.7** | **69 %** | **52 µs** |
+| Downtown | BFS | 93.0 | 12.9 | 12.3 | 100 % | 43 µs |
+| | DFS | 86.5 | 63.4 | 24.1 | 14 % | 55 µs |
+| | A* | 15.9 | 12.9 | 9.3 | 100 % | 23 µs |
+| | Greedy | 15.2 | 13.5 | 9.2 | 80 % | 17 µs |
+| Arena | BFS | 110.5 | 11.6 | 18.9 | 100 % | 53 µs |
+| | DFS | 115.5 | 75.2 | 64.4 | 5 % | 75 µs |
+| | A* | 17.7 | 11.6 | 14.7 | 100 % | 30 µs |
+| | Greedy | 14.7 | 12.5 | 13.8 | 70 % | 21 µs |
+| Twin Islands | BFS | 106.4 | 13.0 | 13.7 | 100 % | 49 µs |
+| | DFS | 97.6 | 76.6 | 29.2 | 10 % | 61 µs |
+| | A* | 21.0 | 13.0 | 10.1 | 100 % | 31 µs |
+| | Greedy | 17.5 | 14.4 | 9.4 | 70 % | 21 µs |
+| Vortex | BFS | 114.5 | 19.2 | 10.5 | 100 % | 50 µs |
+| | DFS | 110.6 | 66.5 | 12.3 | 10 % | 66 µs |
+| | A* | 45.6 | 19.2 | 7.4 | 100 % | 57 µs |
+| | Greedy | 34.6 | 23.1 | 7.3 | 60 % | 35 µs |
+| Labyrinth | BFS | 128.7 | 16.9 | 14.3 | 100 % | 57 µs |
+| | DFS | 131.3 | 84.2 | 24.9 | 4 % | 80 µs |
+| | A* | 33.7 | 16.9 | 9.7 | 100 % | 47 µs |
+| | Greedy | 24.5 | 19.1 | 8.7 | 67 % | 27 µs |
+| **All maps** | **BFS** | **110.6** | **14.7** | **13.9** | **100 %** | **50 µs** |
+| | **DFS** | **108.3** | **73.2** | **31.0** | **9 %** | **67 µs** |
+| | **A\*** | **26.8** | **14.7** | **10.2** | **100 %** | **38 µs** |
+| | **Greedy** | **21.3** | **16.5** | **9.7** | **69 %** | **24 µs** |
 
 The longest trip on every map (runner start -> the farthest tile), as explored / path:
 
@@ -801,7 +805,7 @@ The longest trip on every map (runner start -> the farthest tile), as explored /
 * **DFS explores as much as BFS but its paths are 5x longer** (73.2 vs 14.7). It also uses
   the most memory, because its stack keeps duplicate entries (lazy deletion).
 * **Where the heuristic misleads, A\* pays.** On Vortex, A* explores 45.6 tiles and takes
-  slightly longer than BFS (116 vs 98 µs), because each heap operation costs more than a
+  slightly longer than BFS (57 vs 50 µs), because each heap operation costs more than a
   deque operation. A heuristic is only as good as its estimate.
 * Every search takes far less than a millisecond, so the agents can afford to think on every tile.
 
@@ -836,19 +840,33 @@ The longest trip on every map (runner start -> the farthest tile), as explored /
 
 Totals: **BFS 91/100, A\* 90/100, Greedy 95/100, DFS 41/100** maps cleared.
 
+With more games the picture gets sharper. **100 games per map** (seeds 1-100, the numbers used
+in the final report, `python report/experiments.py`):
+
+| Runner | Downtown | Arena | Twin Islands | Vortex | Labyrinth | All maps |
+|---|---:|---:|---:|---:|---:|---:|
+| BFS | 87 | 67 | 100 | 92 | 98 | **444/500 (89 %)** |
+| DFS | 22 | 0 | 19 | 81 | 46 | **168/500 (34 %)** |
+| A* | 83 | 70 | 99 | 91 | 97 | **440/500 (88 %)** |
+| Greedy | 85 | 71 | 98 | 91 | 97 | **442/500 (88 %)** |
+
 **How to read it:**
 
-* **BFS, A\* and Greedy are about equally good** (90-95 %). The runner's *safety* comes from
-  the territory rules, not from the path algorithm. Most of its searches are short hops to
-  nearby food, where all three find the same or almost the same route. The small differences
-  (91 / 90 / 95) are within the noise of 100 games.
+* **BFS, A\* and Greedy are about equally good** (88-89 % over 500 games each). Most of the
+  runner's searches are short hops to nearby food, where all three find the same or almost the
+  same route. Greedy's small lead in the 20-game table (95 against 90) was chance: it
+  disappears with 100 games per map.
 * **But A\* and Greedy do it with 2-3x less work**: 5-8 tiles explored per decision instead
   of 12-18 for BFS.
-* **DFS is clearly worse** (41 %). Its routes are long detours: (1) it eats slowly, so it
-  often runs out of time (Twin Islands: 223 s on average, close to the 240 s limit);
+* **DFS is clearly worse** (34 % over 500 games). Its routes are long detours: (1) it eats
+  slowly, so it often runs out of time (Twin Islands: 223 s on average, close to the 240 s limit);
   (2) the territory guarantee holds only along *shortest* paths, so a long detour reaches
   tiles later than planned and walks into hunters (2.0 deaths per game on average, against
   about 1.0 for the others). On the open Arena it never clears the map.
+* **Blocking the tiles outside the territory costs nothing, but we could not prove that it
+  helps.** Without that planning rule, the A\* runner cleared 428 of 500 games instead of 440, a
+  difference within the noise. The runner also chooses its *goals* by safety and checks them
+  again on every tile, which may already prevent most mistakes.
 * This is the most important lesson of the experiment: **an optimal path matters when time
   matters.**
 
@@ -864,13 +882,14 @@ and changed:
 * We traced every lost game tile by tile. That led to the territory idea, the "room" rule for
   escaping, the "boxed in" rule and the hysteresis.
 * The Arena was redesigned (hunters start in the corners, a tunnel through the middle row).
-  Together, these changes took the Arena from 0 % to 80-90 % cleared.
+  Together, these changes took the Arena from 0 % to about 70 % cleared
+  (67-71 of 100 games).
 
 ---
 
 ## 11. Tests
 
-`python -m unittest discover -s tests -v` runs 24 tests in about 6 seconds, without a window.
+`python -m unittest discover -s tests -v` runs 24 tests in a few seconds, without a window.
 
 | Test file | What is checked |
 |---|---|
@@ -894,7 +913,8 @@ V = vertices (open tiles, about 175-245), E = edges (about 205-290).
 | `neighbors(tile)` | O(1) | |
 | BFS, multi-source BFS | O(V + E) | O(V) |
 | DFS | O(V + E) | O(V + E) (stack with duplicates) |
-| A*, Greedy | O(E log V) | O(V + E) (heap entries) |
+| A* | O(V + E log V) | O(V + E) (heap entries, duplicates allowed) |
+| Greedy | O(E + V log V) | O(V) (each tile enters the heap once) |
 | Reconstruct a path | O(path length) | O(path length) |
 | One runner decision | at most 8 passes of O(V + E): danger + reach + up to 4 "room" BFS + 1-2 searches | O(V) |
 | One hunter decision | 1 BFS distance map + at most 2 searches | O(V) |
@@ -906,8 +926,8 @@ under a millisecond.
 
 ## 13. Presentation plan (about 10 minutes)
 
-**Before you start:** open the menu with `run.bat`, press `F11` for full screen. Select
-Downtown, runner A*, 4 hunters.
+**Before you start:** open the menu with `run.bat` (Mac: `run.command`), press `F11` (Mac:
+`Cmd+F`) for full screen. Select Downtown, runner A*, 4 hunters.
 
 1. **The idea (1 min).** "A maze chase where both sides are AI. The maze is a graph, and
    every move is the result of a graph search: BFS, DFS, A* and Greedy, the algorithms
@@ -930,8 +950,8 @@ Downtown, runner A*, 4 hunters.
    Greedy is fooled by the rings.
 6. **The numbers (1 min).** Show the tables in section 10 (or run
    `python main.py --benchmark --games 3` live, which takes a few seconds). "A* explores 4x
-   fewer tiles than BFS for the same shortest path. A DFS runner clears only 41 % of the
-   maps, against 90 %+ for the others, because long routes waste time and walk into danger."
+   fewer tiles than BFS for the same shortest path. A DFS runner clears only 34 % of its
+   games, against 88-89 % for the others, because long routes waste time and walk into danger."
 7. **Code tour (1 min).** `maze.py` (adjacency list), `bfs.py`, `astar.py`: short and
    commented, with the same interface for all four.
 
@@ -1017,11 +1037,11 @@ Not explicitly, but their strategies complement each other. The Stalker chases f
 behind, while the Ambusher uses a BFS distance map to reach the runner's *planned* route
 before the runner does. Together they form a pincer.
 
-**Why does the Greedy runner win as often as the A\* runner (even slightly more)?**
+**Why does the Greedy runner win as often as the A\* runner?**
 The runner's searches are mostly short hops to nearby, safe food. Over such short distances
-Greedy usually finds the same route as A*, with even fewer tiles explored. Safety comes from
-the territory rules, not from the path algorithm. The difference (95 vs 90 of 100 games) is
-within statistical noise. On long trips, Greedy's paths are clearly worse (section 10.1).
+Greedy usually finds the same route as A*, with even fewer tiles explored. Over 500 games each,
+Greedy cleared 442 and A* 440, so there is no real difference. On long trips, Greedy's paths
+are clearly worse (section 10.1).
 
 **Why does the DFS runner lose so often?**
 Two reasons. Its long detours make it slow to eat (time runs out). And the territory

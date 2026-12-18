@@ -1,0 +1,3 @@
+# Launchers need the line endings of their own system, whatever computer they are checked out on.
+*.command text eol=lf
+*.bat     text eol=crlf
